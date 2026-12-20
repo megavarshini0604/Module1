@@ -20,6 +20,8 @@ else:
    print("ODD")
 ```
 ## Output
-3 ODD
+
+<img width="341" height="188" alt="image" src="https://github.com/user-attachments/assets/50bd1dd5-a637-4169-8811-730a36f048cb" />
+
 ## Result
 Thus the python program is successfully executed.
